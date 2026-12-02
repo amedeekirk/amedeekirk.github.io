@@ -6,7 +6,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "4.1.13",
+    "@tailwindcss/cli": "4.3.5",
     "jsdom": "^27.0.0",
     "tailwindcss": "4.1.13"
   }
